@@ -1,0 +1,15 @@
+Put your own images inside this folder.
+
+Use these filenames so you do NOT need to change the HTML/JS:
+- hero-main.jpg
+- kota.jpg
+- chicken-plate.jpg   -> this is used for Chicken Feet with Pap and Salad
+- beef-stew.jpg
+- braai-pack.jpg
+- mogodu-monday.jpg
+- vetkoek.jpg
+- chips-russian.jpg
+- malva-pudding.jpg
+- cooldrink.jpg
+
+If you want different filenames, edit the image paths in app.js.
